@@ -55,6 +55,15 @@ section{padding:clamp(64px,9vw,120px) 0}
 .welten figcaption{position:relative;background:var(--rinde2);padding:18px 20px 22px;flex:1}
 .welten p{margin:6px 0 0;font-size:1rem;line-height:1.5}
 
+.oben3{margin:44px 0 22px}
+.mythos{padding-top:0}
+.mythos .vor{max-width:68ch}
+.goetter{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:30px 40px}
+.goetter li{display:grid;grid-template-columns:92px 1fr;gap:18px;align-items:center}
+.goetter img{width:92px;height:auto;filter:drop-shadow(0 10px 14px #0008)}
+.goetter h3{color:var(--gold)}
+.goetter p{margin:4px 0 0;font-size:1rem;line-height:1.5}
+
 .winter{position:relative;overflow:hidden;min-height:92vh;display:flex;align-items:flex-end;padding:0;background:#26323d}
 .winter::after{content:"";position:absolute;inset:0;background:linear-gradient(#26323d 0,#26323d00 22%,#1c232b00 40%,#1c232bd9 82%,var(--rinde) 100%)}
 .winter .weit{position:relative;z-index:2;width:100%;padding-bottom:9vh}
@@ -78,9 +87,11 @@ footer p{margin:6px 0}
   .welten{grid-template-columns:repeat(2,1fr);gap:14px}
   .welten figcaption{padding:14px 14px 18px}
   .welten h3{font-size:1.15rem}.welten p{font-size:.95rem}
+  .goetter{grid-template-columns:repeat(2,1fr);gap:24px}
   .mehr dl{grid-template-columns:1fr;gap:26px}
   .buehne .weit{padding:0}.buehne h2,.buehne .klein{padding:0 24px}.buehne{--film-r:0}
 }
+@media(max-width:620px){.goetter{grid-template-columns:1fr}}
 @media(max-width:520px){.oben .l{display:none}.welten{grid-template-columns:1fr}.held .innen{padding-bottom:6vh}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.knopf,.welten img{transition:none}}
 
